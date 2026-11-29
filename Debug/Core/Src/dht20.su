@@ -1,0 +1,5 @@
+dht20.c:20:6:dht20_init	24	static
+dht20.c:37:6:dht20_reset	32	static
+dht20.c:56:6:dht20_start	24	static
+dht20.c:79:6:dht20_read	40	static
+dht20.c:103:6:init_reading	8	static

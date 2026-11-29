@@ -1,0 +1,6 @@
+scheduler.c:21:17:get_task_count	16	static
+scheduler.c:29:6:SCH_Init	16	static
+scheduler.c:45:6:SCH_Update	4	static
+scheduler.c:60:10:SCH_Add_Task	48	static,ignoring_inline_asm
+scheduler.c:106:9:SCH_Delete_Task	32	static,ignoring_inline_asm
+scheduler.c:147:6:SCH_Dispatch_Tasks	24	static

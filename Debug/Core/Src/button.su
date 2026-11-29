@@ -1,0 +1,5 @@
+button.c:35:22:read_hardware_pin	16	static
+button.c:45:6:button_reading	24	static
+button.c:76:9:is_button_holding_1s	16	static
+button.c:81:9:is_button_pressed	16	static
+button.c:91:9:is_button_pressed_1s	16	static
