@@ -79,6 +79,10 @@ void task_lcd_update(void) {
     lcd_display_update();
 }
 
+void task_fsm_run(void) {
+    fsm_system_run();
+}
+
 
 /* USER CODE END 0 */
 
@@ -137,6 +141,7 @@ int main(void)
   SCH_Add_Task(task_read_dht20, 0, 100);
   SCH_Add_Task(task_1s, 0, 40);
   SCH_Add_Task(task_lcd_update, 0, 1);
+  SCH_Add_Task(task_fsm_run, 0, 1);
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -144,7 +149,6 @@ int main(void)
   while (1)
   {
 	  SCH_Dispatch_Tasks();
-	  fsm_system_run();
 
     /* USER CODE END WHILE */
 

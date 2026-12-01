@@ -1,0 +1,19 @@
+@"
+# Thư mục build của STM32CubeIDE
+Debug/
+Release/
+
+# Các file biên dịch trung gian và đầu ra
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.list
+*.map
+
+# File cấu hình cá nhân của IDE (tùy chọn)
+.settings/
+.mxproject
+"@ | Out-File -FilePath .gitignore -Encoding utf8
