@@ -17,7 +17,7 @@ GPIO_PinState debug_button_state[4] = {GPIO_PIN_SET, GPIO_PIN_SET, GPIO_PIN_SET,
 #define BUTTON_IS_RELEASED  GPIO_PIN_SET    // Nhả = 1
 
 // Số lần đọc để xác nhận nhấn giữ 1 giây (100 lần * 10ms = 1000ms)
-#define DURATION_FOR_AUTO_INCREASING 100
+#define DURATION_FOR_AUTO_INCREASING 30
 
 //Mảng lưu cờ sự kiện (chỉ bật 1 lần khi vừa nhấn)
 static uint8_t button_event_flag[NO_OF_BUTTONS] = {0, 0, 0, 0};

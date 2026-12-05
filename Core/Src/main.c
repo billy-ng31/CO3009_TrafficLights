@@ -75,12 +75,21 @@ void task_1s(void) {
     }
 }
 
+void task_button_reading(void) {
+    button_reading();
+}
+
+
 void task_lcd_update(void) {
     lcd_display_update();
 }
 
 void task_fsm_run(void) {
     fsm_system_run();
+}
+
+void task_timer_run(void) {
+    timer_run();
 }
 
 
@@ -138,10 +147,13 @@ int main(void)
   SCH_Init();
 
   // add tassk
+  SCH_Add_Task(task_timer_run, 0, 1);
   SCH_Add_Task(task_read_dht20, 0, 100);
   SCH_Add_Task(task_1s, 0, 40);
-  SCH_Add_Task(task_lcd_update, 0, 1);
-  SCH_Add_Task(task_fsm_run, 0, 1);
+  SCH_Add_Task(task_lcd_update, 0, 5);
+  SCH_Add_Task(task_fsm_run, 0, 2);
+  SCH_Add_Task(task_button_reading, 0, 5);
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -383,8 +395,6 @@ static void MX_GPIO_Init(void)
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
     if (htim->Instance == TIM2) {
     	SCH_Update();
-        button_reading();
-        timer_run();
     }
 }
 /* USER CODE END 4 */
